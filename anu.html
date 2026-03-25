@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anuja Ware Portfolio</title>
+
+<style>
+
+/* ===== Animated Background ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+
+    background: linear-gradient(-45deg, #ff416c, #ff4b2b, #1fa2ff, #12d8fa, #a6ffcb);
+    background-size: 400% 400%;
+    animation: bgAnimation 10s ease infinite;
+}
+
+/* BG Animation */
+@keyframes bgAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== Header ===== */
+header {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* ===== Circle Name ===== */
+.name-circle {
+    width: 180px;
+    height: 180px;
+    margin: auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    box-shadow: 0 0 30px rgba(0,0,0,0.4);
+
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px;
+
+    animation: glow 2s infinite alternate;
+}
+
+/* Glow Animation */
+@keyframes glow {
+    from {
+        box-shadow: 0 0 10px #fff, 0 0 20px #00c6ff;
+    }
+    to {
+        box-shadow: 0 0 20px #fff, 0 0 40px #0072ff;
+    }
+}
+
+/* About Text */
+header p {
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+
+/* ===== Sections ===== */
+section {
+    background: rgba(0,0,0,0.5);
+    margin: 20px;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+/* Cards */
+.card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255,255,255,0.9);
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 250px;
+    transition: 0.3s;
+}
+
+/* Card Hover */
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.7);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <!-- Circle Name -->
+    <div class="name-circle">
+        Anuja<br>Ware
+    </div>
+
+    <h1>About Me</h1>
+    <p>
+        I am Anuja Ware, a motivated and hardworking student from Pune.
+        I am currently pursuing Diploma in IT and interested in web development.
+    </p>
+</header>
+
+<section>
+    <h2>Education</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>AISSMS Polytechnic</h3>
+            <p>Diploma in Information Technology   i am currently pursuing a Diploma in Information Technology from AISSMS College, Pune. I am learning programming languages and improving my technical skills, especially in web development.</p>
+</p>
+        </div>
+
+        <div class="card">
+            <h3>Higher Secondary</h3>
+            <p>completed my school education from New High School, Ulup. During my schooling, I developed basic knowledge in academics and participated in various school activities which helped improve my confidence and skills</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Email: wareanuja23@example.com</p>
+    <p>Phone: +918329805030</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Anuja Ware</p>
+</footer>
+
+</body>
+</html>
